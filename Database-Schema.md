@@ -6,13 +6,16 @@
 |---|---|---|
 | `id`  | integer  |  not null, primary key |
 |  `username` |  string |  not null, indexed, unique |
+| `name` | string | not null, indexed |
 |  `email` |  string | not null, indexed, unique  |
 |  `password_digest` |  string |  not null |
 |  `session_token` |  string |  not null, indexed, unique |
 |  `created_at` |  datetime |  not null |
 |  `updated_at` |  datetime |  not null |
 
+* each user has many connections
 * index on `username, unique: true`
+* index on `name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -26,6 +29,7 @@
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
+* `post` belongs to `user_id`
 * `user_id` references `users`
 * index on `user_id`
 
@@ -39,7 +43,9 @@
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
+* each `like` belongs to a `user`
 * `liker_id` references `users`
+* each `like` belongs to a `post`
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
@@ -56,7 +62,9 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
+* each `comment` belongs to a `user`
 * `commenter_id` references `users`
+* each `comment` belongs to a `post`
 * `post_id` references `posts`
 * index on `commenter_id`
 * index on `post_id`
@@ -65,13 +73,14 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 
 | column name  | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed, foreign key  |
+| owner_id  | integer  | not null, indexed, foreign key  |
 | connection_id  | integer  | not null, indexed, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
+* each `connection` belongs to a `user`
 * `user_id` references `users`
+* each `connection` belongs to a `connected user`
 * `connection_id` references `users`
 * index on `[:user_id, :connection_id], unique: true`
 
