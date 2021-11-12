@@ -29,7 +29,7 @@
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
-* `post` belongs to `user_id`
+* each post belongs to a user
 * `user_id` references `users`
 * index on `user_id`
 
@@ -43,9 +43,9 @@
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* each `like` belongs to a `user`
+* each like belongs to a user
 * `liker_id` references `users`
-* each `like` belongs to a `post`
+* each like belongs to a post
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
@@ -62,9 +62,9 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* each `comment` belongs to a `user`
+* each comment belongs to a user
 * `commenter_id` references `users`
-* each `comment` belongs to a `post`
+* each comment belongs to a post
 * `post_id` references `posts`
 * index on `commenter_id`
 * index on `post_id`
@@ -75,13 +75,14 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 |---|---|---|
 | owner_id  | integer  | not null, indexed, foreign key  |
 | connection_id  | integer  | not null, indexed, foreign key  |
+| request_status | boolean | not null |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* each `connection` belongs to a `user`
-* `user_id` references `users`
-* each `connection` belongs to a `connected user`
+* each connection belongs to an owner
+* `owner_id` references `users`
+* each connection belongs to a connected user
 * `connection_id` references `users`
-* index on `[:user_id, :connection_id], unique: true`
+* index on `[:owner_id, :connection_id], unique: true`
 
 A separate index for `user_id` or `friend_id` is not necessary because the first index adds it automatically.
