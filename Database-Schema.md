@@ -21,14 +21,13 @@
 | column name  | data type  | details  |
 |---|---|---|
 | id | integer  | not null, primary key  |
+| body  | string  | not null  |
 |  user_id | integer  | not null, indexed, foreign key |
-|  post_id | integer  | not null, indexed, foreign key |
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
 * `user_id` references `users`
 * index on `user_id`
-* index on `post_id`
 
 ## `likes`
 
@@ -52,8 +51,8 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | body  | string  | not null  |
-| commenter_id  | integer  | not null, indexed  |
-| post_id  | integer  | not null, indexed  |
+| commenter_id  | integer  | not null, indexed, foreign key  |
+| post_id  | integer  | not null, indexed, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
@@ -67,13 +66,13 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 | column name  | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed  |
-| friend_id  | integer  | not null, indexed  |
+| user_id  | integer  | not null, indexed, foreign key  |
+| connection_id  | integer  | not null, indexed, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
 * `user_id` references `users`
-* `friend_id` references `users`
-* index on `[:user_id, :friend_id], unique: true`
+* `connection_id` references `users`
+* index on `[:user_id, :connection_id], unique: true`
 
 A separate index for `user_id` or `friend_id` is not necessary because the first index adds it automatically.
