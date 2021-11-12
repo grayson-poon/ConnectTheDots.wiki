@@ -75,4 +75,4 @@ A separate index for `post_id` or `user_id` is not necessary because the first i
 * `friend_id` references `users`
 * index on `[:user_id, :friend_id], unique: true`
 
-A separate index for `post_id` or `user_id` is not necessary because the first index adds it automatically.
+A separate index for `user_id` or `friend_id` is not necessary because the first index adds it automatically.
