@@ -32,11 +32,11 @@ Bonus:
 
 | column name  | data type  | details  |
 |---|---|---|
-| id | integer  | not null, primary key  |
-| body  | string  | not null  |
-|  user_id | integer  | not null, indexed, foreign key |
-|  created_at | datetime  |  not null |
-|  updated_at | datetime  |  not null |
+| `id` | integer  | not null, primary key  |
+| `body`  | string  | not null  |
+|  `user_id` | integer  | not null, indexed, foreign key |
+|  `created_at` | datetime  |  not null |
+|  `updated_at` | datetime  |  not null |
 
 * belongs to `user`
 * `user_id` references `users`
@@ -55,11 +55,11 @@ Bonus:
 
 | column name  | data type  | details  |
 |---|---|---|
-| owner_id  | integer  | not null, indexed, foreign key  |
-| connection_id  | integer  | not null, indexed, foreign key  |
-| request_status | boolean | not null |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
+| `owner_id`  | integer  | not null, indexed, foreign key  |
+| `connection_id`  | integer  | not null, indexed, foreign key  |
+| `request_status` | boolean | not null |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  |
 
 * belongs to `owner`
 * `owner_id` references `users`
@@ -75,11 +75,11 @@ Bonus:
 
 | column name  | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| liker_id  | integer  | not null, indexed, foreign key  |
-| post_id  | integer  | not null, indexed, foreign key  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
+| `id`  | integer  | not null, primary key  |
+| `liker_id`  | integer  | not null, indexed, foreign key  |
+| `post_id`  | integer  | not null, indexed, foreign key  |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  |
 
 * belongs to `user`
 * `liker_id` references `users`
@@ -95,12 +95,12 @@ Bonus:
 
 | column name  | data type  | details  |
 |---|---|---|
-| id  | integer  | not null, primary key  |
-| body  | string  | not null  |
-| commenter_id  | integer  | not null, indexed, foreign key  |
-| post_id  | integer  | not null, indexed, foreign key  |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
+| `id` | integer  | not null, primary key  |
+| `body` | string  | not null  |
+| `commenter_id`  | integer  | not null, indexed, foreign key  |
+| `post_id`  | integer  | not null, indexed, foreign key  |
+| `created_at`  | datetime  | not null  |
+| `updated_at`  | datetime  | not null  |
 
 * belongs to `user`
 * `commenter_id` references `users`
