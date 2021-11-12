@@ -13,11 +13,20 @@
 |  `created_at` |  datetime |  not null |
 |  `updated_at` |  datetime |  not null |
 
-* each user has many connections
+* has many `posts`
+* has many `connections`
 * index on `username, unique: true`
 * index on `name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+Bonus:
+* has many `likes`
+* has many `comments`
+
+
+***
+
 
 ## `posts`
 
@@ -29,9 +38,38 @@
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
-* each post belongs to a user
+* belongs to `user`
 * `user_id` references `users`
 * index on `user_id`
+
+Bonus:
+
+* has many `likes`
+* has many `comments`
+
+
+***
+
+
+## `connections`
+
+| column name  | data type  | details  |
+|---|---|---|
+| owner_id  | integer  | not null, indexed, foreign key  |
+| connection_id  | integer  | not null, indexed, foreign key  |
+| request_status | boolean | not null |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
+* belongs to `owner`
+* `owner_id` references `users`
+* `connection_id` references `users`
+* index on `[:owner_id, :connection_id], unique: true`
+
+
+***
+
+# Bonus
 
 ## `likes`
 
@@ -43,13 +81,15 @@
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* each like belongs to a user
+* belongs to `user`
 * `liker_id` references `users`
-* each like belongs to a post
+* belongs to `post`
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
-A separate index for `liker_id` or `post_id` is not necessary because the first index adds it automatically.
+
+***
+
 
 ## `comments`
 
@@ -62,27 +102,11 @@ A separate index for `liker_id` or `post_id` is not necessary because the first 
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* each comment belongs to a user
+* belongs to `user`
 * `commenter_id` references `users`
-* each comment belongs to a post
+
+* belongs to `post`
 * `post_id` references `posts`
+
 * index on `commenter_id`
 * index on `post_id`
-
-## `connections`
-
-| column name  | data type  | details  |
-|---|---|---|
-| owner_id  | integer  | not null, indexed, foreign key  |
-| connection_id  | integer  | not null, indexed, foreign key  |
-| request_status | boolean | not null |
-| created_at  | datetime  | not null  |
-| updated_at  | datetime  | not null  |
-
-* each connection belongs to an owner
-* `owner_id` references `users`
-* each connection belongs to a connected user
-* `connection_id` references `users`
-* index on `[:owner_id, :connection_id], unique: true`
-
-A separate index for `user_id` or `friend_id` is not necessary because the first index adds it automatically.
