@@ -43,4 +43,4 @@
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
-A separate index for post_id or user_id is not necessary because the first index adds it automatically.
+A separate index for `post_id` or `user_id` is not necessary because the first index adds it automatically.
