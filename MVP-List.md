@@ -13,22 +13,26 @@ ConnectTheDots, a LinkedIn clone, is a professional networking application that 
 * Logged in users can create posts
 * Logged in users can edit/delete their existing posts
 
-### 4. Likes and Comments (11/23/2021, 2 days)
+### 4. Connections (11/23/2021, 2 days)
 
-* Logged in users can 'like' and 'comment' on posts
-* The like count is displayed for each post
+* Users can connect with other users to add them to their network
+* Users can view a list of their connections
 
 ### 5. Dashboard and Personal Profile (11/25/2021, 2 days)
 
-* Users have a private feed/dashboard of other user's posts
+* Users have a private feed/dashboard of connected user's posts
 * Users have a public profile of their past and/or current professional experience
 
-### 6. Connections (11/28/2021, 2 days)
-
-* Users can connect with other users to add them to their network
-
-### 7. Search Users (11/27/2021, 1 day)
+### 6. Search Users (11/27/2021, 1 day)
 
 * Users can search for other users by input text to see that user's profile
 
-### 8. Production README (11/30/2021, 1 day)
+### 7. Production README (11/28/2021, 1 day)
+
+***
+
+### Bonus Features
+
+* Logged in users can write comments for posts
+* Logged in users can 'like' posts
+* 'Like' counts will be displayed for each post
