@@ -23,12 +23,12 @@ LinkedOut, a LinkedIn clone, is a professional networking application that allow
 * Users have a private feed/dashboard of other user's posts
 * Users have a public profile of their past and/or current professional experience
 
-### 6. Search Users (11/27/2021, 1 day)
-
-* Users can search for other users by input text to see that user's profile
-
-### 7. Connections (11/28/2021, 2 days)
+### 6. Connections (11/28/2021, 2 days)
 
 * Users can connect with other users to add them to their network
+
+### 7. Search Users (11/27/2021, 1 day)
+
+* Users can search for other users by input text to see that user's profile
 
 ### 8. Production README (11/30/2021, 1 day)
