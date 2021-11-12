@@ -44,3 +44,35 @@
 * index on `[:post_id, :user_id], unique: true`
 
 A separate index for `post_id` or `user_id` is not necessary because the first index adds it automatically.
+
+## `comments`
+
+| column name  | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+| body  | string  | not null  |
+| author_id  | integer  | not null, indexed  |
+| post_id  | integer  | not null, indexed  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
+* `author_id` references `users`
+* `post_id` references `posts`
+* index on `author_id`
+* index on `post_id`
+
+## `connections`
+
+| column name  | data type  | details  |
+|---|---|---|
+| id  | integer  | not null, primary key  |
+| user_id  | integer  | not null, indexed  |
+| friend_id  | integer  | not null, indexed  |
+| created_at  | datetime  | not null  |
+| updated_at  | datetime  | not null  |
+
+* `user_id` references `users`
+* `friend_id` references `users`
+* index on `[:user_id, :friend_id], unique: true`
+
+A separate index for `post_id` or `user_id` is not necessary because the first index adds it automatically.
