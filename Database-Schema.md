@@ -26,24 +26,25 @@
 |  created_at | datetime  |  not null |
 |  updated_at | datetime  |  not null |
 
-* `author_id` references `users`
-* index on `author_id`
+* `user_id` references `users`
+* index on `user_id`
+* index on `post_id`
 
 ## `likes`
 
 | column name  | data type  | details  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-| user_id  | integer  | not null, indexed, foreign key  |
+| liker_id  | integer  | not null, indexed, foreign key  |
 | post_id  | integer  | not null, indexed, foreign key  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* `user_id` references `users`
+* `liker_id` references `users`
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
-A separate index for `post_id` or `user_id` is not necessary because the first index adds it automatically.
+A separate index for `liker_id` or `post_id` is not necessary because the first index adds it automatically.
 
 ## `comments`
 
@@ -51,14 +52,14 @@ A separate index for `post_id` or `user_id` is not necessary because the first i
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | body  | string  | not null  |
-| author_id  | integer  | not null, indexed  |
+| commenter_id  | integer  | not null, indexed  |
 | post_id  | integer  | not null, indexed  |
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 
-* `author_id` references `users`
+* `commenter_id` references `users`
 * `post_id` references `posts`
-* index on `author_id`
+* index on `commenter_id`
 * index on `post_id`
 
 ## `connections`
