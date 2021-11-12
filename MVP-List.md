@@ -13,18 +13,18 @@ LinkedOut, a LinkedIn clone, is a professional networking application that allow
 * Logged in users can create posts
 * Logged in users can edit/delete their existing posts
 
-### 4. Likes (11/24/2021, 2 days)
+### 4. Likes and Comments (11/24/2021, 2 days)
 
-* Logged in users can 'like' posts
+* Logged in users can 'like' and 'comment' on posts
 * The like count is displayed for each post
 
 ### 5. Dashboard and Personal Profile (11/26/2021, 2 days)
 
 * Users have a private feed/dashboard of other user's posts
-* Users have a public profile of their posts
+* Users have a public profile of their past and/or current professional experience
 
-### 6. Search Users (11/28/2021, 1 day)
+### 6. Search Users (11/28/2021, 2 days)
 
 * Users can search for other users by input text to see that user's profile
 
-### 7. Production README (11/29/2021, 5 days)
+### 7. Production README (11/30/2021, 1 day)
