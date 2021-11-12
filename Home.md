@@ -1,6 +1,6 @@
 Welcome to the FSP wiki!
 
-Full Project: [FSP Project Name blank for now]()
+Full Project: [ConnectTheDots]()
 
 1. [MVP List](https://github.com/grayson-poon/FSP/wiki/MVP-List)
 2. [Database Schema](https://github.com/grayson-poon/FSP/wiki/Database-Schema)
