@@ -44,6 +44,7 @@ Bonus:
 | `updated_at`       | datetime  | not null                               |
 
 * belongs to `user`
+* has many `educations`
 * index on `first_name`
 * index on `last_name`
 * index on `[:user_id, :id], unique: true`
@@ -51,6 +52,7 @@ Bonus:
 
 
 ***
+
 
 ## education
 
