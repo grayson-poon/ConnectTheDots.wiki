@@ -71,10 +71,10 @@ Bonus:
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
-belongs to `user`
-belongs to `profile`
-index on `user_id`
-index on `profile_id`
+* belongs to `user`
+* belongs to `profile`
+* index on `user_id`
+* index on `profile_id`
 
 
 ***
