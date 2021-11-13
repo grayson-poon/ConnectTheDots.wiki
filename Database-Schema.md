@@ -128,20 +128,19 @@ Bonus:
 
 ## `connections`
 
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, unique, primary key  |
-| `user_id`         | integer   | not null, indexed, foreign key |
-| `connection_id`   | integer   | not null, indexed, foreign key |
-| `request_status`  | boolean   | not null                       |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| column name        | data type | details                        |
+|--------------------|-----------|--------------------------------|
+| `owner_id`         | integer   | not null, indexed, foreign key |
+| `connection_id`    | integer   | not null, indexed, foreign key |
+| `request_accepted` | boolean   | not null                       |
+| `created_at`       | datetime  | not null                       |
+| `updated_at`       | datetime  | not null                       |
 
 * belongs to `user`
-* index on `user_id`
+* index on `owner_id`
 * index on `connection_id`
-* index on `[:connection_id, :user_id], unique: true`
-* `user_id` references `users`
+* index on `[:connection_id, :owner_id], unique: true`
+* `owner_id` references `users`
 * `connection_id` references `users`
 
 
