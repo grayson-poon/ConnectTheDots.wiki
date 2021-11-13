@@ -82,8 +82,8 @@ Bonus:
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
-* `liker_id` references `users`
 * belongs to `post`
+* `liker_id` references `users`
 * `post_id` references `posts`
 * index on `[:post_id, :user_id], unique: true`
 
@@ -103,8 +103,8 @@ Bonus:
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
-* `commenter_id` references `users`
 * belongs to `post`
+* `commenter_id` references `users`
 * `post_id` references `posts`
 * index on `commenter_id`
 * index on `post_id`
