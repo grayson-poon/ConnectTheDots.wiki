@@ -67,7 +67,7 @@ Bonus:
 | `start_date`     | string    | not null                       |
 | `end_date`       | string    | not null                       |
 | `user_id`        | integer   | not null, indexed, foreign key |
-| `profile_id`     | integer   | not null, foreign key, indexed |
+| `profile_id`     | integer   | not null, indexed, foreign key |
 | `created_at`     | datetime  | not null                       |
 | `updated_at`     | datetime  | not null                       |
 
@@ -111,7 +111,7 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | integer   | not null, unique, primary key  |
 | `body`            | string    | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
@@ -134,7 +134,7 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | integer   | not null, unique, primary key  |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `connection_id`   | integer   | not null, indexed, foreign key |
 | `request_status`  | boolean   | not null                       |
@@ -158,7 +158,7 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | integer   | not null, unique, primary key  |
 | `liker_id`        | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
@@ -178,7 +178,7 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key          |
+| `id`              | integer   | not null, unique, primary key  |
 | `body`            | string    | not null                       |
 | `commenter_id`    | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key |
