@@ -1,4 +1,4 @@
-### 1. Hosting on Heroku (12/03/2021)
+### 1. Hosting on Heroku (12/03/2021, 1 day)
 
 ### 2. New account creation, login and a guest/demo login profile (11/19/2021, 2 days)
 
