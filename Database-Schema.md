@@ -108,7 +108,7 @@ Bonus:
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, unique, primary key  |
-| `body`            | string    | not null                       |
+| `body`            | text      | not null                       |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
