@@ -11,10 +11,11 @@
 | `created_at`      | datetime  | not null                      |
 | `updated_at`      | datetime  | not null                      |
 
-* has many `posts`
-* has many `connections`
+* has one `profile`
 * has many `experiences`
 * has many `educations`
+* has many `connections`
+* has many `posts`
 * index on `first_name`
 * index on `last_name`
 * index on `email, unique: true`
@@ -28,7 +29,7 @@ Bonus:
 ***
 
 
-## profiles
+## `profiles`
 
 | column name        | data type | details                                |
 |--------------------|-----------|----------------------------------------|
@@ -54,7 +55,7 @@ Bonus:
 
 ***
 
-## experiences
+## `experiences`
 
 | column name      | data type | details                        |
 |------------------|-----------|--------------------------------|
@@ -75,12 +76,14 @@ Bonus:
 * belongs to `profile`
 * index on `user_id`
 * index on `profile_id`
+* `user_id` references `users`
+* `profile_id` references `profiles`
 
 
 ***
 
 
-## education
+## `educations`
 
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
