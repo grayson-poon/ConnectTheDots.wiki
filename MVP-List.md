@@ -1,5 +1,3 @@
-ConnectTheDots, a LinkedIn clone, is a professional networking application that allows users to create posts, update their work history and connect with other users to digitally record their professional experiences and build a network.
-
 ### 1. Hosting on Heroku (12/03/2021)
 
 ### 2. New account creation, login and a guest/demo login profile (11/19/2021, 2 days)
