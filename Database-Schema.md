@@ -130,6 +130,7 @@ Bonus:
 
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
+| `id`               | integer   | not null, unique, primary key  |
 | `owner_id`         | integer   | not null, indexed, foreign key |
 | `connection_id`    | integer   | not null, indexed, foreign key |
 | `request_accepted` | boolean   | not null                       |
