@@ -5,8 +5,6 @@
 | column name       | data type | details                       |
 |-------------------|-----------|-------------------------------|
 | `id`              | integer   | not null, unique, primary key |
-| `first_name`      | string    | not null, indexed             |
-| `last_name`       | string    | not null, indexed             |
 | `email`           | string    | not null, unique, indexed     |
 | `password_digest` | string    | not null                      |
 | `session_token`   | string    | not null, indexed, unique     |
@@ -15,6 +13,8 @@
 
 * has many `posts`
 * has many `connections`
+* has many `experiences`
+* has many `educations`
 * index on `first_name`
 * index on `last_name`
 * index on `email, unique: true`
@@ -45,10 +45,36 @@ Bonus:
 
 * belongs to `user`
 * has many `educations`
+* has many `experiences`
 * index on `first_name`
 * index on `last_name`
 * index on `[:user_id, :id], unique: true`
 * `user_id` references `users`
+
+
+***
+
+## experiences
+
+| column name      | data type | details                        |
+|------------------|-----------|--------------------------------|
+| `id`             | integer   | not null, unique, primary key  |
+| `title`          | string    | not null                       |
+| `company`        | string    | not null                       |
+| `location`       | string    | not null                       |
+| `current_status` | boolean   | not null                       |
+| `description`    | text      |                                |
+| `start_date`     | string    | not null                       |
+| `end_date`       | string    | not null                       |
+| `user_id`        | integer   | not null, indexed, foreign key |
+| `profile_id`     | integer   | not null, foreign key, indexed |
+| `created_at`     | datetime  | not null                       |
+| `updated_at`     | datetime  | not null                       |
+
+belongs to `user`
+belongs to `profile`
+index on `user_id`
+index on `profile_id`
 
 
 ***
@@ -76,6 +102,7 @@ Bonus:
 * index on `profile_id`
 * `user_id` references `users`
 * `profile_id` references `profiles`
+
 
 ***
 
@@ -122,8 +149,8 @@ Bonus:
 * `connection_id` references `users`
 
 
-
 ***
+
 
 # Bonus
 
