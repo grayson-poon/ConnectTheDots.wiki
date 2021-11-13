@@ -12,8 +12,6 @@
 | `updated_at`      | datetime  | not null                      |
 
 * has one `profile`
-* has many `experiences`
-* has many `educations`
 * has many `connections`
 * has many `posts`
 * has many `comments`
