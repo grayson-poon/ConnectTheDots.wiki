@@ -2,9 +2,9 @@
 
 ### 2. New account creation, login and a guest/demo login profile (11/19/2021, 2 days)
 
-* Users can sign up, sign in, log out
-* Users can use a guest/demo login to try the site
-* Users can't use certain features without logging in (create posts & like posts)
+* Users can create an account, sign in and sign out
+* Users can use a guest/demo login to explore the site
+* Users can't use certain features without logging in (create posts & make connections with other users)
 
 ### 3. Posts (11/21/2021, 2 days)
 
