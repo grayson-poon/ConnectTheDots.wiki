@@ -175,6 +175,10 @@ Bonus:
 * index on `commenter_id`
 * index on `post_id`
 
+Bonus:
+
+* has many `likes`
+
 
 ***
 
