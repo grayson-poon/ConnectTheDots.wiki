@@ -16,10 +16,10 @@
 * Users can connect with other users to add them to their network
 * Users can view a list of their connections
 
-### 5. Dashboard and Personal Profile (11/25/2021, 2 days)
+### 5. Profile Page (11/25/2021, 2 days)
 
 * Users have a private feed/dashboard of connected user's posts
-* Users have a public profile of their past and/or current professional experience
+* Users will be able to edit their profile page with experiences, 
 
 ### 6. Search Users (11/27/2021, 1 day)
 
