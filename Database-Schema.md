@@ -69,16 +69,12 @@ Bonus:
 | `description`       | text      |                                |
 | `start_date`        | string    | not null                       |
 | `end_date`          | string    | not null                       |
-| `user_id`           | integer   | not null, indexed, foreign key |
 | `profile_id`        | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
-* belongs to `user`
 * belongs to `profile`
-* index on `user_id`
 * index on `profile_id`
-* `user_id` references `users`
 * `profile_id` references `profiles`
 
 
@@ -91,21 +87,16 @@ Bonus:
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, unique, primary key  |
 | `school`     | string    | not null                       |
-| `degree`     | string    | not null                       |
-| `field`      | string    | not null                       |
+| `degree`     | string    |                                |
+| `field`      | string    |                                |
 | `start_date` | string    | not null                       |
 | `end_date`   | string    | not null                       |
-| `activities` | text      |                                |
-| `user_id`    | integer   | not null, indexed, foreign key |
 | `profile_id` | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
-* belongs to `user`
 * belongs to `profile`
-* index on `user_id`
 * index on `profile_id`
-* `user_id` references `users`
 * `profile_id` references `profiles`
 
 
