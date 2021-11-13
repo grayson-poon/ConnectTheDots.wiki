@@ -5,7 +5,7 @@
 * Users will be able to create an account, sign in and sign out
 * Users will be able to use a guest/demo login profile to explore the features of the site
 * Users will be sent to their profile page upon new account creation
-* Users must be logged in to use features such as editing their profile, making connections, and posting
+* Users must be logged in to use features such as editing their profile, making connections, posting, and commenting
 
 ### 3. Profile Page (11/21/2021, 2 days)
 
@@ -16,7 +16,7 @@
 ### 4. Posts (11/23/2021, 2 days)
 
 * Logged in users will be able to create/view/edit/delete their existing posts
-* Logged in users will have a feed to view posts
+* Logged in users will be able to view posts from a feed
 * Logged in users will be able to view their posts and their connections' posts on their feed
 
 ### 5. Connections (11/25/2021, 2 days)
