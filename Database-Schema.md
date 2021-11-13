@@ -27,6 +27,7 @@ Bonus:
 
 ***
 
+
 ## profiles
 
 | column name        | data type | details                                |
@@ -36,8 +37,7 @@ Bonus:
 | `last_name`        | string    | not null, indexed                      |
 | `pronouns`         | string    |                                        |
 | `location`         | string    | not null                               |
-| `headline`         | string    |                                        |
-| `current_position` | integer   |                                        |
+| `headline`         | string    | not null                               |
 | `bio`              | text      |                                        |
 | `user_id`          | integer   | not null, unique, foreign key, indexed |
 | `created_at`       | datetime  | not null                               |
