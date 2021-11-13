@@ -27,6 +27,26 @@ Bonus:
 
 ***
 
+## profiles
+
+| column name        | data type | details                                |
+|--------------------|-----------|----------------------------------------|
+| `id`               | integer   | not null, unique, primary key          |
+| `first_name`       | string    | not null, indexed                      |
+| `last_name`        | string    | not null, indexed                      |
+| `pronouns`         | string    |                                        |
+| `location`         | string    |                                        |
+| `headline`         | string    |                                        |
+| `current_position` | integer   |                                        |
+| `bio`              | text      |                                        |
+| `user_id`          | integer   | not null, unique, foreign key, indexed |
+| `created_at`       | datetime  | not null                               |
+| `updated_at`       | datetime  | not null                               |
+
+index on `first_name`
+index on `last_name`
+index on `[:user_id, :id], unique: true`
+
 
 ## `posts`
 
@@ -55,16 +75,16 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `owner_id`        | integer   | not null, foreign key          |
+| `user_id`         | integer   | not null, foreign key          |
 | `connection_id`   | integer   | not null, indexed, foreign key |
 | `request_status`  | boolean   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* belongs to `owner`
-* `owner_id` references `users`
+* belongs to `user`
+* `user_id` references `users`
 * `connection_id` references `users`
-* index on `[:owner_id, :connection_id], unique: true`
+* index on `[:connection_id, :user_id], unique: true`
 
 
 ***
