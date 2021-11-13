@@ -43,9 +43,14 @@ Bonus:
 | `created_at`       | datetime  | not null                               |
 | `updated_at`       | datetime  | not null                               |
 
+belongs to `user`
 index on `first_name`
 index on `last_name`
 index on `[:user_id, :id], unique: true`
+`user_id` references `users`
+
+
+***
 
 
 ## `posts`
@@ -75,16 +80,20 @@ Bonus:
 
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
-| `user_id`         | integer   | not null, foreign key          |
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
 | `connection_id`   | integer   | not null, indexed, foreign key |
 | `request_status`  | boolean   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
+* index on `user_id`
+* index on `connection_id`
+* index on `[:connection_id, :user_id], unique: true`
 * `user_id` references `users`
 * `connection_id` references `users`
-* index on `[:connection_id, :user_id], unique: true`
+
 
 
 ***
