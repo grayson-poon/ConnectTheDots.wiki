@@ -109,14 +109,14 @@ Bonus:
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, unique, primary key  |
 | `body`            | text      | not null                       |
-| `user_id`         | integer   | not null, indexed, foreign key |
+| `profile_id`      | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* belongs to `user`
+* belongs to `profile`
 * has many `comments`
-* `user_id` references `users`
-* index on `user_id`
+* `profile_id` references `profiles`
+* index on `profile_id`
 
 Bonus:
 
