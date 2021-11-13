@@ -38,7 +38,7 @@ Bonus:
 | `first_name`       | string    | not null, indexed                      |
 | `last_name`        | string    | not null, indexed                      |
 | `pronouns`         | string    |                                        |
-| `location`         | string    | not null                               |
+| `current_location` | string    | not null                               |
 | `headline`         | string    | not null                               |
 | `about`            | text      |                                        |
 | `user_id`          | integer   | not null, unique, foreign key, indexed |
@@ -59,20 +59,20 @@ Bonus:
 
 ## `experiences`
 
-| column name      | data type | details                        |
-|------------------|-----------|--------------------------------|
-| `id`             | integer   | not null, unique, primary key  |
-| `title`          | string    | not null                       |
-| `company`        | string    | not null                       |
-| `location`       | string    | not null                       |
-| `current_status` | boolean   | not null                       |
-| `description`    | text      |                                |
-| `start_date`     | string    | not null                       |
-| `end_date`       | string    | not null                       |
-| `user_id`        | integer   | not null, indexed, foreign key |
-| `profile_id`     | integer   | not null, indexed, foreign key |
-| `created_at`     | datetime  | not null                       |
-| `updated_at`     | datetime  | not null                       |
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, unique, primary key  |
+| `title`             | string    | not null                       |
+| `company`           | string    | not null                       |
+| `location`          | string    | not null                       |
+| `employment_status` | boolean   | not null                       |
+| `description`       | text      |                                |
+| `start_date`        | string    | not null                       |
+| `end_date`          | string    | not null                       |
+| `user_id`           | integer   | not null, indexed, foreign key |
+| `profile_id`        | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
 
 * belongs to `user`
 * belongs to `profile`
