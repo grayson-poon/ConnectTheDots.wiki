@@ -182,12 +182,13 @@ Bonus:
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, unique, primary key  |
 | `liker_id`        | integer   | not null, indexed, foreign key |
-| `post_id`         | integer   | not null, indexed, foreign key |
+| `is_for_post`     | boolean   | not null                       |
+| `entity_id`       | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
 * belongs to `post`
+* belongs to `comment`
 * `liker_id` references `users`
-* `post_id` references `posts`
-* index on `[:post_id, :user_id], unique: true`
+* `entity_id` references `posts` or `comments`
