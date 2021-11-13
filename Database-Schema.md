@@ -16,14 +16,15 @@
 * has many `educations`
 * has many `connections`
 * has many `posts`
+* has many `comments`
 * index on `first_name`
 * index on `last_name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
 Bonus:
+
 * has many `likes`
-* has many `comments`
 
 
 ***
@@ -54,6 +55,7 @@ Bonus:
 
 
 ***
+
 
 ## `experiences`
 
@@ -121,13 +123,13 @@ Bonus:
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
+* has many `comments`
 * `user_id` references `users`
 * index on `user_id`
 
 Bonus:
 
 * has many `likes`
-* has many `comments`
 
 
 ***
@@ -155,28 +157,6 @@ Bonus:
 ***
 
 
-# Bonus
-
-## `likes`
-
-| column name       | data type | details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, unique, primary key  |
-| `liker_id`        | integer   | not null, indexed, foreign key |
-| `post_id`         | integer   | not null, indexed, foreign key |
-| `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
-
-* belongs to `user`
-* belongs to `post`
-* `liker_id` references `users`
-* `post_id` references `posts`
-* index on `[:post_id, :user_id], unique: true`
-
-
-***
-
-
 ## `comments`
 
 | column name       | data type | details                        |
@@ -194,3 +174,25 @@ Bonus:
 * `post_id` references `posts`
 * index on `commenter_id`
 * index on `post_id`
+
+
+***
+
+
+## Bonus
+
+## `likes`
+
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, unique, primary key  |
+| `liker_id`        | integer   | not null, indexed, foreign key |
+| `post_id`         | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+* belongs to `user`
+* belongs to `post`
+* `liker_id` references `users`
+* `post_id` references `posts`
+* index on `[:post_id, :user_id], unique: true`
