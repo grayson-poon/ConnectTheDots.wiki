@@ -40,7 +40,7 @@ Bonus:
 | `pronouns`         | string    |                                        |
 | `location`         | string    | not null                               |
 | `headline`         | string    | not null                               |
-| `bio`              | text      |                                        |
+| `about`            | text      |                                        |
 | `user_id`          | integer   | not null, unique, foreign key, indexed |
 | `created_at`       | datetime  | not null                               |
 | `updated_at`       | datetime  | not null                               |
