@@ -104,9 +104,7 @@ Bonus:
 
 * belongs to `user`
 * `commenter_id` references `users`
-
 * belongs to `post`
 * `post_id` references `posts`
-
 * index on `commenter_id`
 * index on `post_id`
