@@ -1,36 +1,51 @@
 ### 1. Hosting on Heroku (12/03/2021, 1 day)
 
-### 2. New account creation, login and a guest/demo login profile (11/19/2021, 2 days)
+### 2. Authentication (11/19/2021, 2 days)
 
-* Users can create an account, sign in and sign out
-* Users can use a guest/demo login to explore the site
-* Users can't use certain features without logging in (create posts & make connections with other users)
+* Users will be able to create an account, sign in and sign out
+* Users will be able to use a guest/demo login profile to explore the features of the site
+* Users will be sent to their profile page upon new account creation
+* Users must be logged in to use features such as editing their profile, making connections, and posting
 
-### 3. Posts (11/21/2021, 2 days)
+### 3. Profile Page (11/21/2021, 2 days)
 
-* Logged in users can create posts
-* Logged in users can edit/delete their existing posts
+* Logged in users will be able to upload a profile picture
+* Logged in users will be able to add their experiences, educations, and personal information to their profile page
+* Logged in users will be able to edit the information on their profile
 
-### 4. Connections (11/23/2021, 2 days)
+### 4. Posts (11/23/2021, 2 days)
 
-* Users can connect with other users to add them to their network
+* Logged in users will be able to create/view/edit/delete their existing posts
+* Logged in users will have a feed to view posts
+* Logged in users will be able to view their posts and their connections' posts on their feed
+
+### 5. Connections (11/25/2021, 2 days)
+
+* Logged in users will be able to request to connect with other users
+* Logged in users will be able to accept/reject connection requests from other users
+* Logged in users will be able to remove their connection with another user
 * Users can view a list of their connections
 
-### 5. Profile Page (11/25/2021, 2 days)
+### 6. Comments (11/27/2021, 2 days)
 
-* Users have a private feed/dashboard of connected user's posts
-* Users will be able to edit their profile page with experiences, 
+* Logged in users will be able to create/view/edit/delete their comments on a post
+* Users will not be able to edit/delete comments that belong to another user
 
-### 6. Search Users (11/27/2021, 1 day)
-
-* Users can search for other users by input text to see that user's profile
-
-### 7. Production README (11/28/2021, 1 day)
+### 7. Production README (11/29/2021, 1 day)
 
 ***
 
-### Bonus Features
+## Bonus Features
 
-* Logged in users can write comments for posts
-* Logged in users can 'like' posts
-* 'Like' counts will be displayed for each post
+### Comments
+
+* Logged in users will be able to reply to comments
+
+### Likes
+
+* Logged in users will be able to create/delete their 'like' on a post or comment
+* Logged in users will be able to see how many 'likes' a post or comment has
+
+### Search Users
+
+* Logged in users will be able to search for other users by name
