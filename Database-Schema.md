@@ -2,21 +2,21 @@
 
 ## `users`
 
-| column name       | data type | details                   |
-|-------------------|-----------|---------------------------|
-| `id`              | integer   | not null, primary key     |
-| `username`        | string    | not null, indexed, unique |
-| `name`            | string    | not null, indexed         |
-| `email`           | string    | not null, indexed, unique |
-| `password_digest` | string    | not null                  |
-| `session_token`   | string    | not null, indexed, unique |
-| `created_at`      | datetime  | not null                  |
-| `updated_at`      | datetime  | not null                  |
+| column name       | data type | details                       |
+|-------------------|-----------|-------------------------------|
+| `id`              | integer   | not null, unique, primary key |
+| `first_name`      | string    | not null, indexed             |
+| `last_name`       | string    | not null, indexed             |
+| `email`           | string    | not null, unique, indexed     |
+| `password_digest` | string    | not null                      |
+| `session_token`   | string    | not null, indexed, unique     |
+| `created_at`      | datetime  | not null                      |
+| `updated_at`      | datetime  | not null                      |
 
 * has many `posts`
 * has many `connections`
-* index on `username, unique: true`
-* index on `name`
+* index on `first_name`
+* index on `last_name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
@@ -35,7 +35,7 @@ Bonus:
 | `first_name`       | string    | not null, indexed                      |
 | `last_name`        | string    | not null, indexed                      |
 | `pronouns`         | string    |                                        |
-| `location`         | string    |                                        |
+| `location`         | string    | not null                               |
 | `headline`         | string    |                                        |
 | `current_position` | integer   |                                        |
 | `bio`              | text      |                                        |
@@ -43,11 +43,11 @@ Bonus:
 | `created_at`       | datetime  | not null                               |
 | `updated_at`       | datetime  | not null                               |
 
-belongs to `user`
-index on `first_name`
-index on `last_name`
-index on `[:user_id, :id], unique: true`
-`user_id` references `users`
+* belongs to `user`
+* index on `first_name`
+* index on `last_name`
+* index on `[:user_id, :id], unique: true`
+* `user_id` references `users`
 
 
 ***
