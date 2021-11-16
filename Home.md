@@ -9,6 +9,6 @@ ConnectTheDots, a LinkedIn clone, is a professional networking application that 
 1. [MVP List](https://github.com/grayson-poon/FSP/wiki/MVP-List)
 2. [Database Schema](https://github.com/grayson-poon/FSP/wiki/Database-Schema)
 3. [Sample State](https://github.com/grayson-poon/FSP/wiki/Sample-State)
-4. [Frontend Routes and Components](https://github.com/grayson-poon/FSP/wiki/Frontend-Routes-and-Components)
+4. [Frontend Routes](https://github.com/grayson-poon/FSP/wiki/Frontend-Routes-and-Components)
 5. [Backend Routes](https://github.com/grayson-poon/FSP/wiki/Backend-Routes)
 
