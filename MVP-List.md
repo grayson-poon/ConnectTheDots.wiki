@@ -31,30 +31,3 @@
 ### 6. Production README (11/29/2021, 1 day)
 
 ### 7. Hosting on Heroku (12/03/2021, 1 day)
-
-***
-
-## Bonus Features
-
-### Educations
-
-* Logged in users will be able to add educations on their profile page
-* Logged in users will be able to edit/delete educations on their profile page
-
-### Experiences
-
-* Logged in users will be able to add experiences on their profile page
-* Logged in users will be able to edit/delete experiences on their profile page
-
-### Comments
-
-* Logged in users will be able to reply to comments
-
-### Likes
-
-* Logged in users will be able to create/delete their 'like' on a post or comment
-* Logged in users will be able to see how many 'likes' a post or comment has
-
-### Search Users
-
-* Logged in users will be able to search for other users by name
