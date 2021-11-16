@@ -39,63 +39,21 @@ Bonus:
 | `current_location` | string    | not null                               |
 | `headline`         | string    | not null                               |
 | `about`            | text      |                                        |
+| `profile_picture`  | string    |                                        |
 | `user_id`          | integer   | not null, unique, foreign key, indexed |
 | `created_at`       | datetime  | not null                               |
 | `updated_at`       | datetime  | not null                               |
 
 * belongs to `user`
-* has many `educations`
-* has many `experiences`
 * index on `first_name`
 * index on `last_name`
 * index on `[:user_id, :id], unique: true`
 * `user_id` references `users`
 
+Bonus:
 
-***
-
-
-## `experiences`
-
-| column name         | data type | details                        |
-|---------------------|-----------|--------------------------------|
-| `id`                | integer   | not null, unique, primary key  |
-| `title`             | string    | not null                       |
-| `company`           | string    | not null                       |
-| `location`          | string    | not null                       |
-| `employment_status` | boolean   | not null                       |
-| `description`       | text      |                                |
-| `start_date`        | string    | not null                       |
-| `end_date`          | string    | not null                       |
-| `profile_id`        | integer   | not null, indexed, foreign key |
-| `created_at`        | datetime  | not null                       |
-| `updated_at`        | datetime  | not null                       |
-
-* belongs to `profile`
-* index on `profile_id`
-* `profile_id` references `profiles`
-
-
-***
-
-
-## `educations`
-
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, unique, primary key  |
-| `school`     | string    | not null                       |
-| `degree`     | string    |                                |
-| `field`      | string    |                                |
-| `start_date` | string    | not null                       |
-| `end_date`   | string    | not null                       |
-| `profile_id` | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
-
-* belongs to `profile`
-* index on `profile_id`
-* `profile_id` references `profiles`
+* has many `educations`
+* has many `experiences`
 
 
 ***
@@ -167,12 +125,59 @@ Bonus:
 Bonus:
 
 * has many `likes`
+* has many `comments`
 
 
 ***
 
 
 ## Bonus
+
+## `experiences`
+
+| column name         | data type | details                        |
+|---------------------|-----------|--------------------------------|
+| `id`                | integer   | not null, unique, primary key  |
+| `title`             | string    | not null                       |
+| `company`           | string    | not null                       |
+| `location`          | string    | not null                       |
+| `employment_status` | boolean   | not null                       |
+| `description`       | text      |                                |
+| `start_date`        | string    | not null                       |
+| `end_date`          | string    | not null                       |
+| `profile_id`        | integer   | not null, indexed, foreign key |
+| `created_at`        | datetime  | not null                       |
+| `updated_at`        | datetime  | not null                       |
+
+* belongs to `profile`
+* index on `profile_id`
+* `profile_id` references `profiles`
+
+
+***
+
+
+## `educations`
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, unique, primary key  |
+| `school`     | string    | not null                       |
+| `degree`     | string    |                                |
+| `field`      | string    |                                |
+| `start_date` | string    | not null                       |
+| `end_date`   | string    | not null                       |
+| `profile_id` | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* belongs to `profile`
+* index on `profile_id`
+* `profile_id` references `profiles`
+
+
+***
+
 
 ## `likes`
 
