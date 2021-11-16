@@ -38,11 +38,13 @@
 
 ### Educations
 
-* Logged in users will be able to add/edit/delete educations on their profile
+* Logged in users will be able to add educations on their profile page
+* Logged in users will be able to edit/delete educations on their profile page
 
 ### Experiences
 
-* Logged in users will be able to add/edit/delete experiences on their profile
+* Logged in users will be able to add experiences on their profile
+* Logged in users will be able to edit/delete experiences on their profile page
 
 ### Comments
 
