@@ -1,6 +1,6 @@
-* `/`
-`/login`
-`/signup`
-`/feed`
-`/users/:userId`
-`/posts`
+* `/login`
+* `/signup`
+* `/users/:userId`
+* `/feed`
+* `/posts/new`
+* `/posts/:postId/edit`
