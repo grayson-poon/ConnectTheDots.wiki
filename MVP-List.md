@@ -36,6 +36,14 @@
 
 ## Bonus Features
 
+### Educations
+
+* Logged in users will be able to add/edit/delete educations on their profile
+
+### Experiences
+
+* Logged in users will be able to add/edit/delete experiences on their profile
+
 ### Comments
 
 * Logged in users will be able to reply to comments
