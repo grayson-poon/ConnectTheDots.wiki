@@ -5,11 +5,10 @@
 * Users will be sent to their profile page upon new account creation
 * Users must be logged in to use features such as editing their profile, making connections, posting, and commenting
 
-### 2. Profile Page (11/21/2021, 2 days)
+### 2. Profile Pictures (11/21/2021, 2 days)
 
-* Logged in users will be able to upload a profile picture
-* Logged in users will be able to add their experiences, educations, and personal information to their profile page
-* Logged in users will be able to edit the information on their profile
+* Users will be able to upload a profile picture when creating an account
+* Logged in users will be able to upload a new profile picture
 
 ### 3. Posts (11/23/2021, 2 days)
 
