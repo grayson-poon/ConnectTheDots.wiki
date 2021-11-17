@@ -24,17 +24,21 @@
 
 ## Protected Routes (accessible if logged in)
 
+* `/`
+  * `Splash`
 * `/feed`
   * `Posts`
   * `Comments`
 * `/comments/new`
   * `NewCommentForm`
+* `comments/:id/edit`
+  * `EditCommentForm`
 * `/user/:id`
   * `Profile`
-* `/user/:id/connections`
-  * `Connections`
 * `/user/:id/edit`
   * `EditProfileForm`
+* `/user/:id/connections`
+  * `Connections`
 * `/posts/new`
   * `NewPostForm`
 * `/posts/:id/edit`
