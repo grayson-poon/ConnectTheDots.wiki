@@ -31,7 +31,7 @@
   * `Comments`
 * `/comments/new`
   * `NewCommentForm`
-* `comments/:id/edit`
+* `/comments/:id/edit`
   * `EditCommentForm`
 * `/user/:id`
   * `Profile`
