@@ -74,17 +74,17 @@
 | column name        | data type | details                        |
 |--------------------|-----------|--------------------------------|
 | `id`               | integer   | not null, unique, primary key  |
-| `owner_id`         | integer   | not null, indexed, foreign key |
+| `user_id`          | integer   | not null, indexed, foreign key |
 | `connection_id`    | integer   | not null, indexed, foreign key |
 | `request_accepted` | boolean   | not null                       |
 | `created_at`       | datetime  | not null                       |
 | `updated_at`       | datetime  | not null                       |
 
 * belongs to `user`
-* index on `owner_id`
+* index on `user_id`
 * index on `connection_id`
-* index on `[:connection_id, :owner_id], unique: true`
-* `owner_id` references `users`
+* index on `[:connection_id, :user_id], unique: true`
+* `user_id` references `users`
 * `connection_id` references `users`
 
 
@@ -97,14 +97,14 @@
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, unique, primary key  |
 | `body`            | string    | not null                       |
-| `commenter_id`    | integer   | not null, indexed, foreign key |
+| `user_id`         | integer   | not null, indexed, foreign key |
 | `post_id`         | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 * belongs to `user`
 * belongs to `post`
-* `commenter_id` references `users`
+* `user_id` references `users`
 * `post_id` references `posts`
-* index on `commenter_id`
+* index on `user_id`
 * index on `post_id`
