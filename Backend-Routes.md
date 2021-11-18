@@ -8,7 +8,7 @@
 
 * `GET /api/users` - returns all users
 * `POST /api/users` - creates a new user
-* `GET /api/users/:id` - returns a payload of information about a specific user
+* `GET /api/users/:id` - returns the profile and all of the connections for a specific user
 * `PATCH /api/users/:id` - edits user information
 
 ### `session`
@@ -25,13 +25,12 @@
 
 ### `connections`
 
-* `GET /api/users/:id/connections` - returns all connections of a particular user
-* `POST /api/users/:id/connections/:connection_id` - creates a connection between two users
-* `DELETE /api/users/:id/connections/:connection_id` - deletes a connection between two users
+* `POST /api/users/:user_id/connections/:id` - creates a connection between two users
+* `DELETE /api/users/:user_id/connections/:id` - deletes a connection between two users
 
 ### `comments`
 
-* `GET /api/posts/:id/comments` - returns all comments belonging to a particular post
+* `GET /api/posts/:post_id/comments` - returns all comments belonging to a particular post
 * `POST /api/comments` - creates a new comment
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
