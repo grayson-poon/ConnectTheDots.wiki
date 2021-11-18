@@ -6,20 +6,17 @@
       1: {
         id: 1,
         email: "spiderman@gmail.com",
-        password_digest: "65asdf465ad645asd465645a",
-        session_token: "98sd7f89sd7",
+        connected_ids: [2, 3],
       },
       2: {
         id: 2,
         email: "hoiyah@gmail.com",
-        password_digest: "ja685sa4df654sd65f",
-        session_token: "54sd65f46s5d",
+        connected_ids: [],
       },
       3: {
         id: 3,
         email: "fullstack@gmail.com",
-        password_digest: "23jh4kj234jklnsdf4sd545",
-        session_token: "321sdadf512",
+        connected_ids: [1,2],
       },
     },
     profiles: {
@@ -57,53 +54,79 @@
         user_id: 3,
       },
     },
+    experiences: {
+      1: {
+        id: 1,
+        title: "Head Chef",
+        company: "In n Out",
+        location: "San Francisco",
+        employment_status: false,
+        description: "description",
+        start_date: "Sept 2021",
+        end_date: "Sept 2021",
+        profile_id: 2,
+      },
+      2: {
+        id: 1,
+        title: "Superhero",
+        company: "self-employed",
+        location: "New York City",
+        employment_status: true,
+        description: "description",
+        start_date: "Sept 2021",
+        end_date: "Sept 2021",
+        profile_id: 1,
+      },
+      3: {
+        id: 3,
+        title: "Ice Cream Server",
+        company: "Baskin Robbins",
+        location: "San Francisco",
+        employment_status: true,
+        description: "description",
+        start_date: "Sept 2021",
+        end_date: "Sept 2021",
+        profile_id: 2,
+      },
+    },
+    educations: {
+      1: {
+        id: 1,
+        school: "UC Irvine",
+        degree: "Ph.D.",
+        field: "Data Science",
+        start_date: "Sept 2021",
+        end_date: "Sept 2022",
+        profile_id: 3,
+      },
+      2: {
+        id: 2,
+        school: "San Francisco State University",
+        degree: null,
+        field: null,
+        start_date: "Sept 2017",
+        end_date: "June 2021",
+        profile_id: 2,
+      },
+    },
     posts: {
       1: {
         id: 1,
         body: "body",
         user_id: 1,
+        created_at: datetime,
       },
       2: {
         id: 2,
         body: "body",
         user_id: 1,
+        created_at: datetime,
       },
       3: {
         id: 3,
         body: "body",
         user_id: 3,
-      },
-    },
-    connections: {
-      1: {
-        id: 1,
-        owner_id: 1,
-        connection_id: 2,
-        request_accepted: true,
-      },
-      2: {
-        id: 2,
-        owner_id: 2,
-        connection_id: 1,
-        request_accepted: true,
-      },
-      3: {
-        id: 3,
-        owner_id: 3,
-        connection_id: 1,
-        request_accepted: false,
-      },
-      4: {
-        id: 4,
-        owner_id: 3,
-        connection_id: 2,
-        request_accepted: true,
-      },
-      5: {
-        id: 5,
-        owner_id: 2,
-        connection_id: 3,
-        request_accepted: true,
+        created_at: datetime,
       },
     },
     comments: {
@@ -112,18 +135,21 @@
         body: "body",
         commenter_id: 2,
         post_id: 1,
+        created_at: datetime,
       },
       2: {
         id: 2,
         body: "body",
         commenter_id: 2,
         post_id: 3,
+        created_at: datetime,
       },
       3: {
         id: 3,
         body: "body",
         commenter_id: 1,
         post_id: 3,
+        created_at: datetime,
       },
     },
   },
@@ -155,6 +181,6 @@
   session: {
     currentUserId: 1,
   },
-}
+};
 
 ```
