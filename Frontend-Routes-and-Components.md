@@ -14,34 +14,37 @@
 
 ## Auth Routes (accessible if not logged in)
 
-* `/signup`
-  * `SignupForm`
-* `/login`
-  * `LoginForm`
+
 
 ***
 
 
 ## Protected Routes (accessible if logged in)
 
-* `/`
+* `/` (Auth Route)
   * `Splash`
-* `/feed`
-  * `Posts`
-  * `Comments`
-* `/comments/new`
-  * `NewCommentForm`
-* `/comments/:id/edit`
-  * `EditCommentForm`
-* `/user/:id`
-  * `Profile`
-* `/user/:id/edit`
-  * `EditProfileForm`
-* `/user/:id/connections`
-  * `Connections`
-* `/posts/new`
+* `/signup` (Auth Route)
+  * `SignupForm`
+* `/login` (Auth Route)
+  * `LoginForm`
+* `/feed` (Protected Route)
+  * `Navbar`
+    * `HomeLink`
+    * `ConnectionsLink`
+      * `ConnectionsList`
+    * `ProfileLink`
+  * `PostFeed`
+    * `CommentsList`
+      * `EditCommentForm`
+    * `NewCommentForm`
   * `NewPostForm`
-* `/posts/:id/edit`
+* `/user/:id` (Protected Route)
+  * `Profile`
+    * `ConnectionsLink`
+      * `ConnectionsList`
+    * `EditProfileForm` 
+  * `* `/posts/:id/edit`
   * `EditPostForm`
+
 * `/logout`
   * `LogoutButton`
