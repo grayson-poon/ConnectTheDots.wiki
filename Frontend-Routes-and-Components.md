@@ -1,20 +1,3 @@
-## Navbar Components
-
-* `TopNavbar`
-  * `HomeLink`
-  * `ConnectionsLink`
-  * `ProfileLink`
-* `LeftNavbar`
-  * `ProfileLink`
-  * `ConnectionsCount`
-* `RightNavbar`
-  * `Navlinks`
-  * `TechnologiesList`
-
-
-***
-
-
 ## Frontend Routes
 
 * `/` (Auth Route)
