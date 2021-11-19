@@ -15,7 +15,7 @@
 ***
 
 
-## Frontend Routes (accessible if logged in)
+## Frontend Routes
 
 * `/` (Auth Route)
   * `Splash`
