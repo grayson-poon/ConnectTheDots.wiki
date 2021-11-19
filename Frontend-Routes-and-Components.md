@@ -12,13 +12,6 @@
 ***
 
 
-## Auth Routes (accessible if not logged in)
-
-
-
-***
-
-
 ## Protected Routes (accessible if logged in)
 
 * `/` (Auth Route)
@@ -31,20 +24,24 @@
   * `Navbar`
     * `HomeLink`
     * `ConnectionsLink`
-      * `ConnectionsList`
     * `ProfileLink`
+  * `NewPostForm`
   * `PostFeed`
     * `CommentsList`
       * `EditCommentForm`
     * `NewCommentForm`
-  * `NewPostForm`
 * `/user/:id` (Protected Route)
+  * `Navbar`
   * `Profile`
     * `ConnectionsLink`
-      * `ConnectionsList`
-    * `EditProfileForm` 
-  * `* `/posts/:id/edit`
-  * `EditPostForm`
-
-* `/logout`
-  * `LogoutButton`
+    * `EditProfileForm` (modal)
+  * `RecentActivityLink`
+* `/user/:id/recent_activity` (Protected Route)
+    * `Navbar`
+    * `UserPosts`
+      * `EditPostForm`
+    * `UserComments`
+      * `EditCommentForm`
+* `/user/:id/connections` (Protected Route)
+  * `Navbar`
+  * `ConnectionsList`
