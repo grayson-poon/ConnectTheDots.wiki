@@ -1,4 +1,4 @@
-## Components
+## Navbar Components
 
 * `TopNavbar`
   * `HomeLink`
@@ -15,7 +15,7 @@
 ***
 
 
-## Protected Routes (accessible if logged in)
+## Frontend Routes (accessible if logged in)
 
 * `/` (Auth Route)
   * `Splash`
