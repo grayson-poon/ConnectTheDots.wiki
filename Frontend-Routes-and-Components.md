@@ -19,9 +19,11 @@
     * `TechnologiesList`
   * `NewPostForm`
   * `PostFeed`
-    * `CommentsList`
-      * `EditCommentForm`
-    * `NewCommentForm`
+    * `Post`
+      * `CommentsList`
+        * `EditCommentForm`
+      * `NewCommentForm`
+    * `EditPostForm`
 * `/user/:id` (Protected Route)
   * `TopNavbar`
     * `HomeLink`
