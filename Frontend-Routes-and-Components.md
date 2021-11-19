@@ -1,12 +1,15 @@
 ## Components
 
-* Root
-  * App
-    * Top NavBar
-    * Left NavBar
-    * Right NavBar
-    * Main
-    * Footer
+* `TopNavbar`
+  * `HomeLink`
+  * `ConnectionsLink`
+  * `ProfileLink`
+* `LeftNavbar`
+  * `ProfileLink`
+  * `ConnectionsCount`
+* `RightNavbar`
+  * `Navlinks`
+  * `TechnologiesList`
 
 
 ***
@@ -21,27 +24,26 @@
 * `/login` (Auth Route)
   * `LoginForm`
 * `/feed` (Protected Route)
-  * `Navbar`
-    * `HomeLink`
-    * `ConnectionsLink`
-    * `ProfileLink`
+  * `TopNavbar`
+  * `LeftNavbar`
+  * `RightNavbar`
   * `NewPostForm`
   * `PostFeed`
     * `CommentsList`
       * `EditCommentForm`
     * `NewCommentForm`
 * `/user/:id` (Protected Route)
-  * `Navbar`
+  * `TopNavbar`
   * `Profile`
     * `ConnectionsLink`
     * `EditProfileForm` (modal)
   * `RecentActivityLink`
 * `/user/:id/recent_activity` (Protected Route)
-    * `Navbar`
+    * `TopNavbar`
     * `UserPosts`
       * `EditPostForm`
     * `UserComments`
       * `EditCommentForm`
 * `/user/:id/connections` (Protected Route)
-  * `Navbar`
+  * `TopNavbar`
   * `ConnectionsList`
