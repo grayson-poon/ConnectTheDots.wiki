@@ -20,7 +20,6 @@
 
 ### `posts`
 
-* `GET /api/posts` - returns all posts from the connected users of the current user
 * `POST /api/posts` - creates a new post
 * `PATCH /api/posts/:id` - edits a post
 * `DELETE /api/posts/:id` - deletes a post
