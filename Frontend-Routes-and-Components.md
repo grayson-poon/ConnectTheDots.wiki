@@ -31,7 +31,7 @@
     * `ProfileLink`
   * `Profile`
     * `ConnectionsLink`
-    * `EditProfileForm` (modal)
+    * `EditProfileForm`
   * `RecentActivityLink`
 * `/user/:id/recent_activity` (Protected Route)
   * `TopNavbar`
