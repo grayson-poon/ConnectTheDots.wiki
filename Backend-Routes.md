@@ -8,7 +8,7 @@
 
 * `GET /api/users` - returns all users
 * `POST /api/users` - creates a new user
-* `GET /api/users/:id` - returns the profile and all of the connections for a specific user
+* `GET /api/users/:id` - returns all of the connections, comments, posts, and the profile belonging to a specific user
 * `PATCH /api/users/:id` - edits user information
 
 ### `session`
