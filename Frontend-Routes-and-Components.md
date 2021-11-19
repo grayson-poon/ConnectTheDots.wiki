@@ -17,17 +17,17 @@
         * `EditCommentForm`
       * `NewCommentForm`
     * `EditPostForm`
-* `/user/:id` (Protected Route)
+* `/user/:userId` (Protected Route)
   * `TopNavbar`
   * `Profile`
     * `EditProfileForm`
   * `RecentActivity`
-* `/user/:id/recent_activity` (Protected Route)
+* `/user/:userId/recent_activity` (Protected Route)
   * `TopNavbar`
   * `UserPosts`
     * `EditPostForm`
-  * `UserComments`
-    * `EditCommentForm`
-* `/user/:id/connections` (Protected Route)
+    * `UserComments`
+      * `EditCommentForm`
+* `/user/:userId/connections` (Protected Route)
   * `TopNavbar`
   * `ConnectionsList`
