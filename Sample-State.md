@@ -11,12 +11,12 @@
       2: {
         id: 2,
         email: "hoiyah@gmail.com",
-        connected_ids: [],
+        connected_ids: [1],
       },
       3: {
         id: 3,
         email: "fullstack@gmail.com",
-        connected_ids: [1,2],
+        connected_ids: [1],
       },
     },
     profiles: {
