@@ -31,3 +31,4 @@
 * `/user/:userId/connections` (Protected Route)
   * `TopNavbar`
   * `ConnectionsList`
+    * `ConnectionsListItem`
