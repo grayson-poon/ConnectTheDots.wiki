@@ -43,7 +43,7 @@
 * belongs to `user`
 * index on `first_name`
 * index on `last_name`
-* index on `[:user_id, :id], unique: true`
+* index on `:user_id, unique: true`
 * `user_id` references `users`
 
 
