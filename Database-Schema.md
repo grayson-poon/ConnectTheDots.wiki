@@ -15,8 +15,6 @@
 * has many `connections`
 * has many `posts`
 * has many `comments`
-* index on `first_name`
-* index on `last_name`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
