@@ -2,47 +2,29 @@
 
 ## `users`
 
-| column name       | data type | details                       |
-|-------------------|-----------|-------------------------------|
-| `id`              | integer   | not null, unique, primary key |
-| `email`           | string    | not null, unique, indexed     |
-| `password_digest` | string    | not null                      |
-| `session_token`   | string    | not null, indexed, unique     |
-| `created_at`      | datetime  | not null                      |
-| `updated_at`      | datetime  | not null                      |
+| column name        | data type | details                       |
+|--------------------|-----------|-------------------------------|
+| `id`               | integer   | not null, unique, primary key |
+| `email`            | string    | not null, unique, indexed     |
+| `password_digest`  | string    | not null                      |
+| `session_token`    | string    | not null, indexed, unique     |
+| `first_name`       | string    | not null, indexed             |
+| `last_name`        | string    | not null, indexed             |
+| `pronouns`         | string    |                               |
+| `current_location` | string    | not null                      |
+| `headline`         | string    | not null                      |
+| `about`            | text      |                               |
+| `profile_picture`  | string    |                               |
+| `created_at`       | datetime  | not null                      |
+| `updated_at`       | datetime  | not null                      |
 
-* has one `profile`
 * has many `connections`
 * has many `posts`
 * has many `comments`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
-
-
-***
-
-
-## `profiles`
-
-| column name        | data type | details                                |
-|--------------------|-----------|----------------------------------------|
-| `id`               | integer   | not null, unique, primary key          |
-| `first_name`       | string    | not null, indexed                      |
-| `last_name`        | string    | not null, indexed                      |
-| `pronouns`         | string    |                                        |
-| `current_location` | string    | not null                               |
-| `headline`         | string    | not null                               |
-| `about`            | text      |                                        |
-| `profile_picture`  | string    |                                        |
-| `user_id`          | integer   | not null, unique, foreign key, indexed |
-| `created_at`       | datetime  | not null                               |
-| `updated_at`       | datetime  | not null                               |
-
-* belongs to `user`
 * index on `first_name`
 * index on `last_name`
-* index on `:user_id, unique: true`
-* `user_id` references `users`
 
 
 ***
