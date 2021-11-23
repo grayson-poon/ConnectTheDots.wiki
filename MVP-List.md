@@ -4,7 +4,7 @@
 
 * Users will be able to create an account, sign in and sign out
 * Users will be able to use a guest/demo login profile to explore the features of the site
-* Users will be sent to their profile page upon new account creation
+* Users will be sent to their feed upon signing up or logging in
 * Users must be logged in to use features such as editing their profile, making connections, posting, and commenting
 
 ### 3. Profile Pictures (11/22/2021, 2 days)
