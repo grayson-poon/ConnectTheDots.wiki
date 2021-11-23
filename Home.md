@@ -4,7 +4,7 @@ ConnectTheDots, a LinkedIn clone, is a professional networking application that 
 
 # ConnectTheDots Design Documents
 
-[ConnectTheDots Live]()
+[ConnectTheDots Live](https://connect-the-dots-grayson-poon.herokuapp.com/#/)
 
 * [MVP List](https://github.com/grayson-poon/ConnectTheDots/wiki/MVP-List)
 * [Database Schema](https://github.com/grayson-poon/ConnectTheDots/wiki/Database-Schema)
