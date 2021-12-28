@@ -4,6 +4,11 @@
 
 ## API Endpoints
 
+### `session`
+
+* `POST /api/session` - login
+* `DELETE /api/session` - logout
+
 ### `users`
 
 * `GET /api/users` - returns all users
@@ -11,29 +16,24 @@
 * `GET /api/users/:id` - returns the profile belonging to a specific user
 * `PATCH /api/users/:id` - edits user information
 
-### `session`
-
-* `POST /api/session` - login
-* `DELETE /api/session` - logout
-
 ### `posts`
 
 * `GET /api/posts` - returns all of the posts from the connected users of the current user
-* `GET /api/users/:user_id/activity` - returns all of the posts of a specific user, all of the posts commented on by that user and those posts' comments
 * `POST /api/posts` - creates a new post
 * `PATCH /api/posts/:id` - edits a post
 * `DELETE /api/posts/:id` - deletes a post
+* `GET /api/users/:user_id/activity` - returns all of the posts created by a user and all of the posts that user has commented on
 
 ### `connections`
 
-* `GET /api/users/:user_id/connections` - returns all of the connections of a particular user
-* `POST /api/users/:user_id/connections/:id` - creates a connection between two users
-* `DELETE /api/users/:user_id/connections/:id` - deletes a connection between two users
+* `GET /api/connections/:id` - returns all of the connections of a particular user
+* `POST /api/connections/:id` - creates a connection request or accepts a connection invite
+* `DELETE /api/connections/:id` - deletes a connection between two users
 
 ### `comments`
 
-* `GET /api/posts/:post_id/comments` - returns all comments belonging to a particular post
 * `POST /api/comments` - creates a new comment
+* `GET /api/comments/:id` - returns a single comment
 * `PATCH /api/comments/:id` - edits a comment
 * `DELETE /api/comments/:id` - deletes a comment
-
+* `GET /api/posts/:post_id/comments` - returns all comments belonging to a particular post
