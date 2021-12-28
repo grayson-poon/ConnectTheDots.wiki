@@ -8,27 +8,30 @@
   * `LoginForm`
 * `/feed` (Protected Route)
   * `TopNavbar`
-  * `LeftNavbar`
-  * `RightNavbar`
-  * `NewPostForm`
+  * `LeftFeedBox`
   * `PostFeed`
-    * `Post`
-      * `CommentsList`
-        * `EditCommentForm`
-      * `NewCommentForm`
-    * `EditPostForm`
+    * `NewPostForm`
+    * `PostIndex`
+      * `PostIndexItem`
+        * `NewCommentForm`
+        * `CommentIndex`
+          * `CommentIndexItem`
+          * `EditCommentForm`
+      * `EditPostForm`
+  * `RightFeedBox`
 * `/user/:userId` (Protected Route)
   * `TopNavbar`
   * `Profile`
     * `EditProfileForm`
-  * `RecentActivity`
-* `/user/:userId/recent_activity` (Protected Route)
-  * `TopNavbar`
+  * `ActivitySection`
+* `/user/:userId/activity` (Protected Route)
+  * `SessionNavbar`
   * `UserPosts`
-    * `EditPostForm`
-    * `UserComments`
-      * `EditCommentForm`
+    * `CommentIndex`
+      * `NewCommentForm`
+      * `CommentIndexItem`
 * `/user/:userId/connections` (Protected Route)
   * `TopNavbar`
-  * `ConnectionsList`
-    * `ConnectionsListItem`
+  * `ConnectionIndex`
+    * `PendingIndexItem`
+    * `ConnectionIndexItem`
