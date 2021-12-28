@@ -28,7 +28,7 @@
 
 * `POST /api/connections/:id` - creates a connection request or accepts a connection invite
 * `DELETE /api/connections/:id` - deletes a connection between two users
-* `GET /api/users/:userId/connections` - returns all of the connections of a particular user
+* `GET /api/users/:user_id/connections` - returns all of the connections of a particular user
 
 ### `comments`
 
