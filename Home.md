@@ -1,6 +1,6 @@
 Welcome to ConnectTheDots!
 
-ConnectTheDots, a LinkedIn clone, is a professional networking application that allows users to create posts, connect with other users and update their profile page with their educations/experiences to build a network and digitally record their professional history.
+ConnectTheDots, a LinkedIn clone, is a professional networking application that allows users to create posts, connect with other users and leave comments on the posts on their feed.
 
 # ConnectTheDots Design Documents
 
